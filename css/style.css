@@ -145,7 +145,7 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url(../img/navi-deco.svg.svg);
+    background-image: url(../img/navi-deco.svg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -252,7 +252,7 @@ img {
     color: #fff;
     background: #d92b44;
     white-space: nowrap;
-    z-index: 10;
+    z-index: 20;
     width: 100%;
     height: 2.6vw;
     min-height: 2rem;

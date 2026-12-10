@@ -38,7 +38,7 @@ body:before {
     right: 7vw;
     bottom: 0;
     width: 42vw;
-    height: 2.6vw;
+    height: 2.3vw;
     z-index: 99;
 }
 
@@ -148,10 +148,11 @@ body:before {
 
 .slid_img img {
     width: auto;
+    background-size: cover;
+    height: 102vh;
 }
 
-
-main {
+.interview_item_range {
     display: grid;
     grid-template-rows: 30vw 30vw 30vw;
     grid-template-columns: 50% 50%;
@@ -161,9 +162,10 @@ main {
     overflow: scroll;
     -ms-overflow-style: none;
     scrollbar-width: none;
+    z-index: 10;
 }
 
-main::-webkit-scrollber {
+_item_range::-webkit-scrollbar {
     display: none;
 }
 
@@ -229,6 +231,7 @@ main::-webkit-scrollber {
     color: #000;
 }
 
+
 .name {
     position: absolute;
     right: 0;
@@ -238,4 +241,76 @@ main::-webkit-scrollber {
     font-weight: 600;
     letter-spacing: .5vw;
     color: #000;
+}
+
+/* --------------------- */
+/* recruitment_container
+/* --------------------- */
+
+.recruitment_container {
+    display: flex;
+    margin: 0 2.6vw;
+}
+
+.recruitment_item_range {
+    display: grid;
+    grid-template-rows: 23vw 23vw;
+    grid-template-columns: 50% 50%;
+    place-items: center;
+    width: 50%;
+    padding: 1vw 2vw;
+}
+
+.recruitment_item_box {
+    width: 90%;
+    height: 21vw;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.recruitment_item_text {
+    position: relative;
+    width: 100%;
+    left: 50%;
+    transform: translate(-50%, 0);
+}
+
+.recruitment_item_img {
+    position: relative;
+    height: 14vw;
+    overflow: hidden;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.recruitment_item_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recruitment_red {
+    position: absolute;
+    background-color: #d92b44;
+    color: #fff;
+    width: 25%;
+    left: 1.8vw;
+    bottom: -3vw;
+    text-align: center;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    font-size: .7vw;
+    line-height: 2.5;
+    border-radius: 50px;
+}
+
+.recruitment_profile {
+    position: absolute;
+    left: 1.8vw;
+    bottom: -5.5vw;
+    color: #000;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    font-size: 1.2vw;
+    letter-spacing: .2vw;
 }
